@@ -1,0 +1,68 @@
+@import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600;700&display=swap");
+@import "tailwindcss";
+
+@theme {
+  --color-navy: #182b49;
+  --color-blue: #38668b;
+  --color-gold: #d6a655;
+  --color-offwhite: #f6f2ea;
+  --font-sans: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: #f6f2ea;
+}
+
+button,
+a,
+select,
+input,
+textarea {
+  border-radius: 0;
+}
+
+.label {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: #0a56a3;
+}
+
+.section-title {
+  margin-top: 0.85rem;
+  max-width: 820px;
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: clamp(3rem, 7vw, 5.8rem);
+  font-weight: 500;
+  letter-spacing: -0.045em;
+  line-height: 0.95;
+}
+
+.car-scroll {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(198, 161, 91, 0.65) transparent;
+}
+
+.car-scroll::-webkit-scrollbar {
+  height: 6px;
+}
+
+.car-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.car-scroll::-webkit-scrollbar-thumb {
+  background: rgba(198, 161, 91, 0.65);
+}
+
+::selection {
+  background: #c6a15b;
+  color: #041023;
+}
